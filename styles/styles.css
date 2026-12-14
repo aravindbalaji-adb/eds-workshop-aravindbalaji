@@ -341,78 +341,32 @@ main .section.highlight {
   padding: 40px 0;
 }
 
- /* H1 - Blue (Primary) */
-.product-card h1 {
-  color: #0d6efd;
-}
 
-/* H2 - Purple */
-.product-card h2 {
-  color: #6610f2;
-}
-
-/* H3 - Cyan (Info) */
-.product-card h3 {
-  color: #0dcaf0;
-}
-
-/* H4 - Green (Success) */
-.product-card h4 {
-  color: #198754;
-}
-
-/* H5 - Orange */
-.product-card h5 {
-  color: #fd7e14;
-}
-
-/* H6 - Red (Danger) */
-.product-card h6 {
-  color: #dc3545;
-}
-
-/* Paragraph - Gray (Secondary) */
 .product-card p {
-  color: #6c757d;
+  color: #000;
 }
 
 /* Bold - Green (Success) */
-.product-card strong {
+.product-card p strong {
+  font-weight: unset;
   color: #198754;
 }
 
 /* Italic - Yellow (Warning) */
-.product-card em {
+.product-card p em {
+  font-style: unset;
   color: #ffc107;
 }
 
 /* Underline - Blue (Primary) */
-.product-card u {
+.product-card p u {
+  text-decoration: unset;
   color: #0d6efd;
 }
 
 /* Strikethrough - Red (Danger) */
-.product-card s,
-.product-card del {
+.product-card p s,
+.product-card p del {
+  text-decoration: unset;
   color: #dc3545;
-}
-
-/* Superscript - Purple */
-.product-card sup {
-  color: #6610f2;
-}
-
-/* Subscript - Cyan (Info) */
-.product-card sub {
-  color: #0dcaf0;
-}
-
-/* Code - Pink */
-.product-card code {
-  color: #d63384;
-}
-
-/* Blockquote - Dark Gray */
-.product-card blockquote {
-  color: #495057;
 }
