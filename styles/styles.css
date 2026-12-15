@@ -341,32 +341,39 @@ main .section.highlight {
   padding: 40px 0;
 }
 
-
 p {
   color: #000;
 }
 
-/* Bold - Green (Success) */
+/* Success */
 p strong {
   font-weight: unset;
   color: #198754;
 }
 
-/* Italic - Yellow (Warning) */
+/* Warning */
 p em {
   font-style: unset;
   color: #ffc107;
 }
 
-/* Underline - Blue (Primary) */
+/* Primary */
 p u {
   text-decoration: unset;
   color: #0d6efd;
 }
 
-/* Strikethrough - Red (Danger) */
+/* Danger */
 p s,
 p del {
   text-decoration: unset;
   color: #dc3545;
+}
+
+/* Info */
+p sup {
+  color: #0dcaf0;
+  vertical-align: unset;
+  font-size: unset;
+
 }
