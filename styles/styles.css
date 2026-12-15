@@ -342,31 +342,31 @@ main .section.highlight {
 }
 
 
-.product-card p {
+p {
   color: #000;
 }
 
 /* Bold - Green (Success) */
-.product-card p strong {
+p strong {
   font-weight: unset;
   color: #198754;
 }
 
 /* Italic - Yellow (Warning) */
-.product-card p em {
+p em {
   font-style: unset;
   color: #ffc107;
 }
 
 /* Underline - Blue (Primary) */
-.product-card p u {
+p u {
   text-decoration: unset;
   color: #0d6efd;
 }
 
 /* Strikethrough - Red (Danger) */
-.product-card p s,
-.product-card p del {
+p s,
+p del {
   text-decoration: unset;
   color: #dc3545;
 }
