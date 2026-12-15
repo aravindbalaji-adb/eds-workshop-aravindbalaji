@@ -352,16 +352,6 @@ p {
 }
 
 
-/* Success */
-h1 em,
-h2 em,
-h3 em,
-h4 em,
-h5 em,
-h6 em {
-  font-style: unset;
-  color: #198754;
-}
 
 /* Primary */
 h1 u,
@@ -374,15 +364,28 @@ h6 u {
   color: #0d6efd;
 }
 
-/* Danger */
-h1 del,
-h2 del,
-h3 del,
-h4 del,
-h5 del,
-h6 del {
-  text-decoration: unset;
-  color: #dc3545;
+/* Secondary */
+h1 sub,
+h2 sub,
+h3 sub,
+h4 sub,
+h5 sub,
+h6 sub {
+  vertical-align: unset;
+  font-size: unset;
+  color: #6c757d;
+}
+
+
+/* Success */
+h1 em,
+h2 em,
+h3 em,
+h4 em,
+h5 em,
+h6 em {
+  font-style: unset;
+  color: #198754;
 }
 
 /* Warning */
@@ -392,10 +395,21 @@ h3 sup,
 h4 sup,
 h5 sup,
 h6 sup {
-  color: #ffc107;
   vertical-align: unset;
   font-size: unset;
+  color: #ffc107;
 
+}
+
+/* Danger */
+h1 del,
+h2 del,
+h3 del,
+h4 del,
+h5 del,
+h6 del {
+  text-decoration: unset;
+  color: #dc3545;
 }
 
 /* Info */
