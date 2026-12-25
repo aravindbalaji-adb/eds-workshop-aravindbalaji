@@ -340,6 +340,9 @@ main .section.highlight {
   margin: 0;
   padding: 40px 0;
 }
+main .section.light-grey {
+  background-color: #f5f5f5;
+}
 
 
 body:has(.grey-red) {
@@ -351,6 +354,3 @@ body:has(.grey-red) * {
   color: inherit !important;
 }
 
-main .section.light-grey {
-  background-color: #f5f5f5;
-}
