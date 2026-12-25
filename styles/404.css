@@ -40,7 +40,7 @@
   border: 1px solid #dbeafe;
   border-radius: 100px;
   background-color: #eff6ff;
-  color: #0066cc;
+  color: #06c;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 1.5px;
@@ -50,7 +50,7 @@
 
 .error-page .error-number {
   margin: 0;
-  color: #0066cc;
+  color: #06c;
   font-size: clamp(120px, 15vw, 200px);
   font-weight: 800;
   line-height: 1;
@@ -96,9 +96,9 @@
   justify-content: center;
   min-height: 48px;
   padding: 12px 28px;
-  border: 1px solid #0066cc;
+  border: 1px solid #06c;
   border-radius: 8px;
-  background-color: #0066cc;
+  background-color: #06c;
   color: #fff;
   font-size: 16px;
   font-weight: 600;
@@ -143,7 +143,7 @@
 /* Keyboard Accessibility */
 
 .error-page .error-actions a:focus-visible {
-  outline: 3px solid #0066cc;
+  outline: 3px solid #06c;
   outline-offset: 4px;
 }
 
