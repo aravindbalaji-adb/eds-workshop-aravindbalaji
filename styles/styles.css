@@ -428,3 +428,8 @@ body:has(.grey-red) {
   background-color: grey;
   color: red;
 }
+
+body:has(.grey-red) * {
+  color: inherit !important;
+}
+
