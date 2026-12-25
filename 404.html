@@ -1,73 +1,114 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+
   <meta
     http-equiv="Content-Security-Policy"
     content="script-src 'nonce-aem' 'strict-dynamic' 'unsafe-inline' http: https:; base-uri 'self'; object-src 'none';"
     move-to-http-header="true"
   >
-  <title>Page not found</title>
-  <script nonce="aem" type="text/javascript">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>404 | Page Not Found</title>
+
+  <meta
+    name="description"
+    content="The page you're looking for doesn't exist or may have been moved."
+  >
+
+  <meta property="og:title" content="404 | Page Not Found">
+
+  <meta name="robots" content="noindex, nofollow">
+
+  <script nonce="aem">
     window.isErrorPage = true;
     window.errorCode = '404';
   </script>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta property="og:title" content="Page not found">
-  <script nonce="aem" src="/scripts/scripts.js" type="module"></script>
+
+  <script
+    nonce="aem"
+    src="/scripts/scripts.js"
+    type="module"
+  ></script>
+
   <script nonce="aem" type="module">
     window.addEventListener('load', () => {
-      if (document.referrer) {
-        const { origin, pathname } = new URL(document.referrer);
-        if (origin === window.location.origin) {
-          const backBtn = document.createElement('a');
-          backBtn.classList.add('button', 'error-button-back');
-          backBtn.href = pathname;
-          backBtn.textContent = 'Go back';
-          backBtn.title = 'Go back';
-          const btnContainer = document.querySelector('.button-container');
-          btnContainer.append(backBtn);
-        }
+      if (!document.referrer) return;
+
+      try {
+        const referrer = new URL(document.referrer);
+
+        if (referrer.origin !== window.location.origin) return;
+
+        const buttonContainer = document.querySelector(
+          '.error-actions'
+        );
+
+        if (!buttonContainer) return;
+
+        const backButton = document.createElement('a');
+
+        backButton.className = 'button secondary error-button-back';
+        backButton.href = `${referrer.pathname}${referrer.search}`;
+        backButton.textContent = 'Go Back';
+
+        buttonContainer.append(backButton);
+      } catch (error) {
+        // Ignore invalid referrer URLs.
       }
     });
   </script>
+
   <script nonce="aem" type="module">
     import { sampleRUM } from '/scripts/aem.js';
-    sampleRUM('404', { source: document.referrer });
+
+    sampleRUM('404', {
+      source: document.referrer,
+    });
   </script>
+
   <link rel="stylesheet" href="/styles/styles.css">
-  <style>
-    main.error {
-      min-height: calc(100vh - var(--nav-height));
-      display: flex;
-      align-items: center;
-    }
-
-    main.error .error-number {
-      width: 100%;
-    }
-
-    main.error .error-number text {
-      font-family: monospace;
-    }
-  </style>
+  <link rel="stylesheet" href="/styles/404.css">
   <link rel="stylesheet" href="/styles/lazy-styles.css">
 </head>
 
 <body>
   <header></header>
-  <main class="error">
-    <div class="section">
-      <svg viewBox="1 0 38 18" class="error-number">
-        <text x="0" y="17">404</text>
-      </svg>
-      <h2 class="error-message">Page Not Found</h2>
-      <p class="button-container">
-        <a href="/" class="button secondary error-button-home">Go home</a>
-      </p>
-    </div>
+
+  <main class="error-page">
+    <section class="error-container">
+
+      <div class="error-content">
+
+        <h1 class="error-number">
+          404
+        </h1>
+
+        <h2 class="error-title">
+          Page Not Found
+        </h2>
+
+        <p class="error-description">
+          Sorry, we couldn't find the page you're looking for.
+          It might have been moved, deleted, or the URL may be incorrect.
+        </p>
+
+        <div class="error-actions">
+          <a
+            href="/"
+            class="button error-button-home"
+          >
+            Back to Home
+          </a>
+        </div>
+
+      </div>
+
+    </section>
   </main>
+
   <footer></footer>
 </body>
-
 </html>

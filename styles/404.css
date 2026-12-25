@@ -1,0 +1,214 @@
+/* ========================================
+   404 Error Page
+======================================== */
+
+.error-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - var(--nav-height, 80px));
+  padding: 80px 24px;
+  background-color: #f8fafc;
+  box-sizing: border-box;
+}
+
+/* Container */
+
+.error-page .error-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Content */
+
+.error-page .error-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Label */
+
+.error-page .error-label {
+  display: inline-block;
+  margin-bottom: 24px;
+  padding: 8px 16px;
+  border: 1px solid #dbeafe;
+  border-radius: 100px;
+  background-color: #eff6ff;
+  color: #0066cc;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* 404 Number */
+
+.error-page .error-number {
+  margin: 0;
+  color: #0066cc;
+  font-size: clamp(120px, 15vw, 200px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -8px;
+}
+
+/* Title */
+
+.error-page .error-title {
+  margin: 24px 0 16px;
+  color: #111827;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Description */
+
+.error-page .error-description {
+  max-width: 520px;
+  margin: 0;
+  color: #64748b;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* Actions */
+
+.error-page .error-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 36px;
+}
+
+/* Home Button */
+
+.error-page .error-button-home {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 28px;
+  border: 1px solid #0066cc;
+  border-radius: 8px;
+  background-color: #0066cc;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.error-page .error-button-home:hover {
+  border-color: #004c99;
+  background-color: #004c99;
+  color: #fff;
+}
+
+/* Go Back Button */
+
+.error-page .error-button-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 28px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #334155;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.error-page .error-button-back:hover {
+  border-color: #94a3b8;
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+/* Keyboard Accessibility */
+
+.error-page .error-actions a:focus-visible {
+  outline: 3px solid #0066cc;
+  outline-offset: 4px;
+}
+
+/* ========================================
+   Tablet: width <= 1023px
+======================================== */
+
+@media (width <= 1023px) {
+  .error-page {
+    padding: 64px 24px;
+  }
+
+  .error-page .error-number {
+    font-size: 150px;
+  }
+
+  .error-page .error-title {
+    font-size: 34px;
+  }
+
+  .error-page .error-description {
+    font-size: 16px;
+  }
+}
+
+/* ========================================
+   Mobile: width <= 767px
+======================================== */
+
+@media (width <= 767px) {
+  .error-page {
+    padding: 48px 20px;
+  }
+
+  .error-page .error-label {
+    margin-bottom: 20px;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .error-page .error-number {
+    font-size: 110px;
+    letter-spacing: -5px;
+  }
+
+  .error-page .error-title {
+    margin: 20px 0 12px;
+    font-size: 28px;
+  }
+
+  .error-page .error-description {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .error-page .error-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .error-page .error-actions a {
+    width: 100%;
+    max-width: 320px;
+    box-sizing: border-box;
+  }
+}
