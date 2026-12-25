@@ -424,9 +424,7 @@ h6 strong {
 
 }
 
-.grey-red {
-  body {
-    background-color: grey;
-    color: red;
-  }
+body:has(.grey-red) {
+  background-color: grey;
+  color: red;
 }
