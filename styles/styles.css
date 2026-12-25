@@ -423,3 +423,10 @@ h6 strong {
   color: #0dcaf0;
 
 }
+
+.grey-red {
+  body {
+    background-color: grey;
+    color: red;
+  }
+}
