@@ -351,3 +351,6 @@ body:has(.grey-red) * {
   color: inherit !important;
 }
 
+main .section.light-grey {
+  background-color: #f5f5f5;
+}
