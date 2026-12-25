@@ -1,0 +1,130 @@
+/* Banner Block */
+
+.banner {
+  background-color: #0066cc;
+  color: #fff;
+  width: 100%;
+}
+
+.banner .banner-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 64px 32px;
+}
+
+/* Content */
+
+.banner .banner-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.banner .banner-content h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+
+.banner .banner-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #fff;
+  margin: 0;
+}
+
+/* CTA */
+
+.banner .banner-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  background-color: #fff;
+  color: #0066cc;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.banner .banner-cta:hover {
+  background-color: #e6f0ff;
+}
+
+/* Image */
+
+.banner .banner-image {
+  width: 100%;
+}
+
+.banner .banner-image picture,
+.banner .banner-image img {
+  display: block;
+  width: 100%;
+}
+
+.banner .banner-image img {
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Tablet: 768px - 1023px */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .banner .banner-container {
+    gap: 32px;
+    padding: 48px 24px;
+  }
+
+  .banner .banner-content h1 {
+    font-size: 36px;
+  }
+
+  .banner .banner-content p {
+    font-size: 16px;
+  }
+
+  .banner .banner-cta {
+    padding: 12px 24px;
+  }
+}
+
+/* Mobile: 767px and below */
+
+@media (max-width: 767px) {
+  .banner .banner-container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 40px 20px;
+  }
+
+  .banner .banner-content {
+    gap: 16px;
+  }
+
+  .banner .banner-content h1 {
+    font-size: 28px;
+  }
+
+  .banner .banner-content p {
+    font-size: 16px;
+  }
+
+  .banner .banner-cta {
+    padding: 12px 20px;
+  }
+
+  .banner .banner-image {
+    width: 100%;
+  }
+}
